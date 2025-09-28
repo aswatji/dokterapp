@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "750033278953",
+    "firebase_url": "https://dokter-ku-20dc6-default-rtdb.firebaseio.com",
+    "project_id": "dokter-ku-20dc6",
+    "storage_bucket": "dokter-ku-20dc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750033278953:android:2f8666ef44b72004155d78",
+        "android_client_info": {
+          "package_name": "com.azzamayyas.dokterakun"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSrhr7qw33FGB-PJkvczJ56tU3tMFhnOU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750033278953:android:a0e32884b8aa1e25155d78",
+        "android_client_info": {
+          "package_name": "com.azzamayyas.dokterku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSrhr7qw33FGB-PJkvczJ56tU3tMFhnOU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,14 @@
+export { default as ChatItem } from "./Chat/ChatItem";
+export { default as InputChat } from "./Chat/InputChat";
+export { default as isMeChat } from "./Chat/isMeChat";
+export { default as otherChat } from "./Chat/otherChat";
+export { default as Header } from "./Header/header";
+export { default as DoctorCategory } from "./Home/doctorCategory";
+export { default as GoodNews } from "./Home/GoodNews";
+export { default as HomeProfile } from "./Home/homeProfile";
+export { default as NewsItemComponent } from "./Home/NewsItemComponent";
+export { default as RatedDoctor } from "./Home/RatedDoctor";
+export { default as List } from "./ListDokter/List";
+export { default as Loading } from "./Loading/loading";
+export { default as Menu } from "./MenuProfile/Menu";
+export { default as ProfileItem } from "./MenuProfile/ProfileItem";

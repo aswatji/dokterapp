@@ -1,0 +1,12 @@
+<svg width="110" height="110" viewBox="0 0 110 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="user_photo_null">
+<mask id="mask0_352_78" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="110" height="110">
+<circle id="Ellipse 6" cx="55" cy="55" r="55" fill="#7D8797"/>
+</mask>
+<g mask="url(#mask0_352_78)">
+<circle id="Ellipse 9" cx="55" cy="55" r="55" fill="#7D8797"/>
+<circle id="Ellipse 7" cx="55" cy="35" r="20" fill="#C3CAD6"/>
+<circle id="Ellipse 8" cx="54.5" cy="105.5" r="43.5" fill="#C3CAD6"/>
+</g>
+</g>
+</svg>
